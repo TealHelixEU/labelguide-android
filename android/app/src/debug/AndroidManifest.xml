@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- DEBUG builds only (merged over main): allow http:// so the emulator can
+     reach a local engine at http://localhost:7546 (with `adb reverse tcp:7546
+     tcp:7546`; 10.0.2.2 is blocked by the web view). Release builds stay
+     https-only. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <application android:usesCleartextTraffic="true" tools:replace="android:usesCleartextTraffic" />
+</manifest>
